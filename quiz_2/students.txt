@@ -1,0 +1,5 @@
+Nino,92
+Giorgi,45
+Ana,78
+Luka,51
+Mariam,38
